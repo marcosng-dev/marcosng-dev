@@ -20,10 +20,9 @@ Sou graduado em **Análise e Desenvolvimento de Sistemas**, com foco em desenvol
 
 Busco constantemente aprimorar meus conhecimentos por meio de estudos, projetos pessoais e novos desafios, com o objetivo de ingressar profissionalmente na área de desenvolvimento de software.
 
-- 🎓 Graduado em Análise e Desenvolvimento de Sistemas.
 - 📚 Atualmente aprofundando meus conhecimentos em Java e Spring Boot.
-- 💻 Interesse em desenvolvimento back-end, APIs REST e bancos de dados.
-- 🚀 Em busca da minha primeira oportunidade na área de desenvolvimento.
+- 💻 Interesse em desenvolvimento back-end, APIs REST e bancos de dados relacionais.
+- 🚀 Em busca da minha primeira oportunidade como desenvolvedor back-end.
 - 📍 Brasília, Distrito Federal — Brasil.
 
 ---
